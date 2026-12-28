@@ -1,6 +1,8 @@
 # Contributing
 
-Open an issue describing a bug or proposed behavior, or submit a pull request
+The following steps apply only to authorized repository collaborators. For bug reports or feature requests, use [GitHub Issues](https://github.com/wandb/terraform-provider-hivemind/issues).
+
+Submit a pull request
 with a focused change. Never include real tokens, state, plans, or private
 organization data in examples, issues, or test fixtures.
 
